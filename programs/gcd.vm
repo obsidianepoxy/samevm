@@ -1,0 +1,23 @@
+# gcd(48, 18)  ->  6
+PUSH 48
+STORE 0
+PUSH 18
+STORE 1
+loop:
+LOAD 1
+JNZ body
+JMP done
+body:
+LOAD 0
+LOAD 1
+MOD
+STORE 2
+LOAD 1
+STORE 0
+LOAD 2
+STORE 1
+JMP loop
+done:
+LOAD 0
+PRINT
+HALT

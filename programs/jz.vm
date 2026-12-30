@@ -1,0 +1,14 @@
+# both conditional jumps are taken; nothing else prints
+PUSH 0
+JZ yes
+PUSH 111
+PRINT
+yes:
+PUSH 5
+JNZ yes2
+PUSH 222
+PRINT
+yes2:
+PUSH 333
+PRINT
+HALT

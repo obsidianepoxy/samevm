@@ -1,0 +1,24 @@
+# 2^40 by doubling  ->  1099511627776  (still exact in a double)
+PUSH 1
+STORE 0
+PUSH 0
+STORE 1
+loop:
+LOAD 1
+PUSH 40
+JLT body
+JMP done
+body:
+LOAD 0
+PUSH 2
+MUL
+STORE 0
+LOAD 1
+PUSH 1
+ADD
+STORE 1
+JMP loop
+done:
+LOAD 0
+PRINT
+HALT

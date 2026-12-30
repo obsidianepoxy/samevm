@@ -1,0 +1,17 @@
+# store, load, swap, dup, drop
+PUSH 5
+STORE 0
+PUSH 9
+STORE 1
+LOAD 0
+LOAD 1
+SWAP
+PRINT
+PRINT
+PUSH 7
+DUP
+PRINT
+PRINT
+PUSH 1
+DROP
+HALT

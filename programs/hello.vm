@@ -1,0 +1,4 @@
+# the smallest program there is
+PUSH 42
+PRINT
+HALT

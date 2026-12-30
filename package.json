@@ -1,0 +1,13 @@
+{
+  "name": "samevm",
+  "private": true,
+  "description": "one tiny VM, six languages, proven identical",
+  "scripts": {
+    "build": "tsc",
+    "test": "./run.sh"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.8",
+    "typescript": "^5.9.3"
+  }
+}
