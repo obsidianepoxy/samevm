@@ -2,6 +2,7 @@
 # run.sh — the referee. Every implementation, every program, byte for byte.
 set -u
 cd "$(dirname "$0")"
+STRICT="${1:-}"   # --strict: a missing language is a failure, not a skip
 
 fail=0
 checked=0
@@ -21,6 +22,7 @@ for entry in "${IMPLS[@]}"; do
   cmd="${entry#*:}"
   if ! command -v "${cmd%% *}" >/dev/null 2>&1; then
     echo "skip  $label (not installed)"
+    if [ "$STRICT" = "--strict" ]; then fail=$((fail + 1)); fi
     continue
   fi
   for f in programs/*.vm; do
